@@ -23,14 +23,14 @@
   },
   "dependencies": {
     "@gladysassistant/integration-sdk": "^0.16.1",
-    "ws": "^8.23.1"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.0",
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   },
   "license": "Apache-2.0",
   "keywords": [
